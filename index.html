@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yaroslav Levandovskyi — Design Coordination, Underground Metro Stations</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='2' y='2' width='28' height='28' fill='none' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Ccircle cx='11' cy='20' r='6' fill='none' stroke='%231a1a1a' stroke-width='1.5'/%3E%3Ccircle cx='21' cy='20' r='6' fill='none' stroke='%237CA500' stroke-width='1.5'/%3E%3C/svg%3E">
+
+<!-- Primary SEO -->
+<meta name="description" content="Yaroslav Levandovskyi — design coordination specialist for underground metro stations. 8 years in metro station design, 4 leading a design department, 5 years building BIM software (Revit API, C#). Seeking cross-border work in Poland, Ireland, Sweden, Netherlands, Norway, Denmark, and England.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Yaroslav Levandovskyi">
+<link rel="canonical" href="https://leyarx.xyz/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Yaroslav Levandovskyi — Design Coordination, Underground Metro Stations">
+<meta property="og:description" content="Design coordination and BIM delivery for underground metro stations. 8 years in metro station design, 4 leading a design department, 5 years building BIM software. Seeking cross-border work across Europe.">
+<meta property="og:url" content="https://leyarx.xyz/">
+<meta property="og:site_name" content="Yaroslav Levandovskyi">
+<meta property="profile:first_name" content="Yaroslav">
+<meta property="profile:last_name" content="Levandovskyi">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Yaroslav Levandovskyi — Design Coordination, Underground Metro Stations">
+<meta name="twitter:description" content="Design coordination and BIM delivery for underground metro stations, joining design teams across Europe.">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Yaroslav Levandovskyi",
+  "url": "https://leyarx.xyz/",
+  "jobTitle": "Design Coordination — Underground Metro Stations",
+  "description": "Design coordination specialist for underground metro stations, aligning architecture, engineering, and operations from concept through BIM-coordinated, construction-ready delivery.",
+  "knowsLanguage": ["Ukrainian", "English", "Polish"],
+  "sameAs": [
+    "https://www.linkedin.com/in/leyarx/",
+    "https://github.com/leyarx"
+  ],
+  "knowsAbout": [
+    "Underground metro station design",
+    "Design coordination",
+    "BIM coordination",
+    "Building Information Modeling",
+    "Revit API",
+    "Architectural project management",
+    "Construction documentation"
+  ],
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "Design Coordination Specialist",
+    "occupationLocation": {
+      "@type": "Place",
+      "name": "Europe"
+    },
+    "skills": "Underground metro station design, multidisciplinary design coordination, BIM coordination, Revit API development (C#), architectural concept design, approval-process documentation"
+  },
+  "email": "mailto:yaroslav@leyarx.xyz"
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper: #FFFFFF;
+    --ink: #1A1A1A;
+    --ink-soft: #444444;
+    --dim: #8A8A8A;
+    --line: #1A1A1A;
+    --line-light: #CFCFCF;
+    --green: #7CA500;
+    --green-dark: #5c7a00;
+  }
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 14.5px;
+    line-height: 1.65;
+  }
+  ::selection{ background: var(--green); color: #fff; }
+
+  a{ color: inherit; }
+
+  .wrap{
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 48px;
+  }
+  @media (max-width: 720px){ .wrap{ padding: 0 22px; } }
+
+  .sheet-border{
+    position: fixed;
+    inset: 10px;
+    border: 1px solid var(--line);
+    pointer-events: none;
+    z-index: 60;
+  }
+  @media (max-width: 720px){ .sheet-border{ inset: 6px; } }
+
+  header.nav{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 68px;
+    line-height: 1;
+  }
+  @media (max-width: 720px){ header.nav{ padding: 0 22px; } }
+  header.nav .mark{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 3px;
+  }
+  header.nav .mark .name{
+    font-size: 13px;
+    letter-spacing: 0.06em;
+    color: var(--ink);
+    text-transform: uppercase;
+    line-height: 1.3;
+  }
+  header.nav .mark .role{
+    font-size: 10px;
+    letter-spacing: 0.04em;
+    color: var(--dim);
+    line-height: 1.3;
+  }
+  header.nav nav{ display:flex; align-items: center; gap: 30px; height: 100%; }
+  @media (max-width: 860px){ header.nav nav{ display:none; } }
+  header.nav nav a{
+    text-decoration: none;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    transition: color 0.15s;
+    display: flex;
+    align-items: center;
+    padding-top: 3px;
+  }
+  header.nav nav a:hover{ color: var(--green-dark); }
+
+  section{
+    padding: 96px 0;
+    border-bottom: 1px solid var(--line);
+    position: relative;
+  }
+  @media (max-width: 720px){ section{ padding: 60px 0; } }
+
+  .drawing-no{
+    position: absolute;
+    top: 40px;
+    right: 48px;
+    font-size: 10px;
+    color: var(--dim);
+    letter-spacing: 0.05em;
+    text-align: right;
+  }
+  @media (max-width: 900px){ .drawing-no{ display:none; } }
+
+  .level-marker{
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: var(--dim);
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 30px;
+  }
+  .level-marker::before{
+    content: '';
+    width: 8px; height: 8px;
+    border: 1px solid var(--green);
+  }
+
+  h1,h2,h3{ font-weight: 600; letter-spacing: -0.01em; }
+
+  /* HERO */
+  .hero{ padding-top: 70px; }
+  .hero-grid{
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items: center;
+  }
+  @media (max-width: 980px){ .hero-grid{ grid-template-columns: 1fr; } }
+
+  .eyebrow{
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--green-dark);
+    margin-bottom: 20px;
+  }
+  .hero h1{
+    font-size: clamp(30px, 3.6vw, 44px);
+    line-height: 1.18;
+    color: var(--ink);
+    max-width: 620px;
+  }
+  .hero .sub{
+    margin-top: 22px;
+    font-size: 16px;
+    color: var(--ink-soft);
+    max-width: 480px;
+  }
+  .cred-timeline{
+    margin-top: 28px;
+    border-left: 2px solid var(--green);
+    padding-left: 16px;
+  }
+  .cred-timeline .t-row{
+    font-size: 12.5px;
+    color: var(--ink-soft);
+    padding: 3px 0;
+    display: flex;
+    gap: 10px;
+  }
+  .cred-timeline .t-row .yrs{
+    color: var(--green-dark);
+    min-width: 44px;
+    flex-shrink: 0;
+  }
+  .cta-row{
+    margin-top: 38px;
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .btn{
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 14px 24px;
+    text-decoration: none;
+    display: inline-block;
+    border: 1px solid var(--ink);
+    transition: all 0.15s;
+  }
+  .btn-primary{ background: var(--ink); color: var(--paper); }
+  .btn-primary:hover{ background: var(--green-dark); border-color: var(--green-dark); }
+  .btn-secondary{ background: transparent; color: var(--ink); }
+  .btn-secondary:hover{ border-color: var(--green-dark); color: var(--green-dark); }
+
+  .hero-visual svg{ width: 100%; height: auto; display:block; }
+  @media (max-width: 980px){ .hero-visual{ margin-top: 10px; } }
+
+  /* POSITIONING */
+  .positioning-statement{
+    font-size: clamp(22px, 2.6vw, 30px);
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 880px;
+    color: var(--ink);
+  }
+  .positioning-statement .dim2{ color: var(--dim); font-weight: 400; }
+  .positioning-meta{
+    margin-top: 44px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    max-width: 900px;
+  }
+  @media (max-width: 720px){ .positioning-meta{ grid-template-columns: 1fr; } }
+  .positioning-meta div{ background: var(--paper); padding: 18px 22px; }
+  .positioning-meta .num{ color: var(--green-dark); font-size: 12px; }
+  .positioning-meta .lbl{ margin-top: 6px; font-size: 12px; color: var(--ink-soft); }
+
+  .section-head{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 50px;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .section-head h2{
+    font-size: clamp(22px, 2.6vw, 30px);
+    color: var(--ink);
+  }
+  .section-head .tag{
+    font-size: 12px;
+    color: var(--dim);
+    max-width: 260px;
+    text-align: right;
+    line-height: 1.6;
+  }
+  @media (max-width: 720px){ .section-head .tag{ text-align:left; } }
+
+  /* SERVICES */
+  .service-row{
+    display: grid;
+    grid-template-columns: 56px 1fr 1.2fr;
+    gap: 30px;
+    padding: 26px 0;
+    border-top: 1px solid var(--line-light);
+    align-items: baseline;
+  }
+  .services-list .service-row:last-child{ border-bottom: 1px solid var(--line-light); }
+  @media (max-width: 780px){ .service-row{ grid-template-columns: 1fr; gap: 6px; } }
+  .service-row .idx{ color: var(--green-dark); font-size: 12px; }
+  .service-row h3{ font-size: 15px; font-weight: 600; color: var(--ink); }
+  .service-row p{ font-size: 13.5px; color: var(--ink-soft); max-width: 440px; }
+
+  /* BACKGROUND */
+  .background-text{
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    max-width: 760px;
+  }
+  .background-text + .background-text{ margin-top: 18px; }
+  .background-text strong{ color: var(--ink); font-weight: 600; }
+
+  /* WHY / STRENGTHS GRID */
+  .why-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1px;
+    background: var(--line-light);
+    border: 1px solid var(--line-light);
+    margin-top: 44px;
+  }
+  @media (max-width: 780px){ .why-grid{ grid-template-columns: 1fr; } }
+  .why-card{ background: var(--paper); padding: 32px; }
+  .why-card h3{
+    font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 8px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .why-card h3::before{ content:''; width: 6px; height: 6px; background: var(--green); flex-shrink:0; }
+  .why-card p{ font-size: 13px; color: var(--ink-soft); line-height: 1.65; }
+
+  /* EXPERTISE TIMELINE */
+  .expertise-wrap{ display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  @media (max-width: 900px){ .expertise-wrap{ grid-template-columns: 1fr; gap: 36px; } }
+
+  .timeline{ position: relative; padding-left: 28px; }
+  .timeline::before{
+    content:'';
+    position: absolute;
+    left: 4px; top: 6px; bottom: 6px;
+    width: 1px;
+    background: var(--line-light);
+  }
+  .tl-item{ position: relative; padding-bottom: 30px; }
+  .tl-item:last-child{ padding-bottom: 0; }
+  .tl-item::before{
+    content:'';
+    position: absolute;
+    left: -28px; top: 4px;
+    width: 9px; height: 9px;
+    border: 1px solid var(--green);
+    background: var(--paper);
+  }
+  .tl-item.nested{ margin-left: 22px; }
+  .tl-item.nested::before{ border-color: var(--dim); width:7px; height:7px; left: -25px; top: 5px;}
+  .tl-item .yrs{ font-size: 12px; color: var(--green-dark); }
+  .tl-item.nested .yrs{ color: var(--ink-soft); }
+  .tl-item .desc{ font-size: 13.5px; color: var(--ink-soft); margin-top: 3px; max-width: 380px; }
+  .tl-item .desc strong{ color: var(--ink); font-weight: 600; }
+
+  .founder-note{ font-size: 14px; color: var(--ink-soft); line-height: 1.8; max-width: 460px; }
+  .founder-note + .founder-note{ margin-top: 18px; }
+  .signature{
+    margin-top: 26px;
+    font-size: 13px;
+    color: var(--ink);
+    border-top: 1px solid var(--line-light);
+    padding-top: 14px;
+    display: inline-block;
+  }
+
+  /* PROCESS */
+  .process-step{
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 26px;
+    padding: 30px 0;
+    border-top: 1px solid var(--line-light);
+  }
+  .process-list .process-step:last-child{ border-bottom: 1px solid var(--line-light); }
+  @media (max-width: 700px){ .process-step{ grid-template-columns: 42px 1fr; gap: 16px; } }
+  .process-step .pnum{ font-size: 20px; color: var(--line-light); }
+  .process-step h3{ font-size: 15px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+  .process-step p{ font-size: 13.5px; color: var(--ink-soft); max-width: 520px; }
+
+  /* MARKETS */
+  .markets-flex{ display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px; }
+  .market-tag{
+    font-size: 12px;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    padding: 9px 16px;
+    display: flex; align-items:center; gap: 9px;
+  }
+  .market-tag::before{ content:''; width: 5px; height:5px; background: var(--green); }
+  .markets-note{ font-size: 13.5px; color: var(--ink-soft); max-width: 640px; }
+  .markets-note + .markets-note{ margin-top: 12px; }
+
+  /* COLLAB */
+  .collab-grid{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-light); border: 1px solid var(--line-light); }
+  @media (max-width: 900px){ .collab-grid{ grid-template-columns: 1fr; } }
+  .collab-col{ background: var(--paper); padding: 32px; }
+  .collab-col h3{
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--green-dark);
+    margin-bottom: 14px;
+  }
+  .collab-col p{ font-size: 13.5px; color: var(--ink-soft); line-height: 1.65; }
+
+  /* CONTACT */
+  .contact-section{ border-bottom: none; }
+  .contact-grid{ display: grid; grid-template-columns: 1.2fr 1fr; gap: 56px; align-items: start; }
+  @media (max-width: 900px){ .contact-grid{ grid-template-columns: 1fr; } }
+  .contact-headline{ font-size: clamp(22px, 2.6vw, 30px); color: var(--ink); line-height: 1.25; max-width: 560px; }
+  .contact-sub{ margin-top: 18px; font-size: 14px; color: var(--ink-soft); max-width: 460px; }
+  .contact-cta{ margin-top: 32px; display:flex; gap: 14px; flex-wrap: wrap; }
+  .contact-block{ border-left: 1px solid var(--line); padding-left: 30px; }
+  @media (max-width: 900px){ .contact-block{ border-left:none; padding-left:0; border-top:1px solid var(--line); padding-top: 24px; } }
+  .contact-block .row{ margin-bottom: 20px; }
+  .contact-block .k{
+    font-size: 10px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--dim); margin-bottom: 6px;
+  }
+  .contact-block .v{ font-size: 14px; color: var(--ink); }
+  .contact-block a{ color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--line); }
+  .contact-block a:hover{ border-color: var(--green-dark); color: var(--green-dark); }
+
+  footer{ padding: 0; }
+  .titleblock{
+    border-top: 2px solid var(--ink);
+    display: grid;
+    grid-template-columns: 2fr repeat(4, 1fr);
+  }
+  @media (max-width: 860px){ .titleblock{ grid-template-columns: 1fr 1fr; } }
+  .tb-cell{
+    border-right: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 14px 18px;
+  }
+  .tb-cell:last-child{ border-right: none; }
+  .tb-cell .k{
+    font-size: 9.5px;
+    letter-spacing: 0.08em; text-transform: uppercase; color: var(--dim); margin-bottom: 5px;
+  }
+  .tb-cell .v{ font-size: 12px; color: var(--ink); }
+  .tb-cell .v a{ text-decoration:none; color: var(--ink); }
+  .tb-cell .v a:hover{ color: var(--green-dark); }
+
+  @media (prefers-reduced-motion: reduce){ *{ transition:none !important; scroll-behavior:auto !important; } }
+</style>
+</head>
+<body>
+
+<div class="sheet-border"></div>
+
+<header class="nav">
+  <div class="mark">
+    <div class="name">Yaroslav Levandovskyi</div>
+    <div class="role">Design Coordination — Underground Metro Stations</div>
+  </div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#background">Background</a>
+    <a href="#process">Process</a>
+    <a href="#markets">Markets</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Underground metro station design coordination</div>
+      <h1>Design coordination for underground metro stations. From concept to construction-ready delivery.</h1>
+      <p class="sub">Aligning architecture, engineering, and operations for underground metro stations — spatial concept work, BIM coordination, and construction-ready documentation, joining your design team alongside local licensed partners.</p>
+      <div class="cred-timeline">
+        <div class="t-row"><span class="yrs">15 yrs</span><span>Architecture, overall</span></div>
+        <div class="t-row"><span class="yrs">8 yrs</span><span>Underground metro station design</span></div>
+        <div class="t-row"><span class="yrs">4 yrs</span><span>Head of Architecture Department</span></div>
+        <div class="t-row"><span class="yrs">5 yrs</span><span>BIM software development, Revit API / C#</span></div>
+      </div>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary">Discuss a Project</a>
+        <a href="#background" class="btn btn-secondary">View Expertise</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <svg viewBox="0 0 560 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="hero-svg-title hero-svg-desc">
+        <title id="hero-svg-title">Underground metro station cross-section diagram</title>
+        <desc id="hero-svg-desc">Technical section drawing showing a typical island platform station: concourse level at grade, platform level below, and twin tunnel bores at track level, with level datums and a dimension line.</desc>
+        <g stroke="#E5E5E3" stroke-width="1">
+          <line x1="0" y1="80" x2="560" y2="80"/>
+          <line x1="0" y1="240" x2="560" y2="240"/>
+          <line x1="0" y1="400" x2="560" y2="400"/>
+        </g>
+
+        <text x="0" y="46" font-size="10" fill="#8A8A8A" letter-spacing="1">GL ±0.00</text>
+        <line x1="0" y1="60" x2="560" y2="60" stroke="#1A1A1A" stroke-width="1"/>
+        <g stroke="#CFCFCF" stroke-width="0.6">
+          <line x1="0" y1="60" x2="10" y2="50"/>
+          <line x1="20" y1="60" x2="30" y2="50"/>
+          <line x1="40" y1="60" x2="50" y2="50"/>
+          <line x1="60" y1="60" x2="70" y2="50"/>
+          <line x1="80" y1="60" x2="90" y2="50"/>
+          <line x1="100" y1="60" x2="110" y2="50"/>
+          <line x1="120" y1="60" x2="130" y2="50"/>
+        </g>
+
+        <rect x="60" y="95" width="440" height="110" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+        <text x="70" y="88" font-size="9.5" fill="#5C5C5C" letter-spacing="1">CONCOURSE LEVEL</text>
+        <line x1="130" y1="130" x2="130" y2="195" stroke="#CFCFCF" stroke-width="1"/>
+        <line x1="430" y1="130" x2="430" y2="195" stroke="#CFCFCF" stroke-width="1"/>
+        <path d="M150 178 L280 150 L410 178" stroke="#7CA500" stroke-width="1.4" fill="none"/>
+        <path d="M270 150 l10 -6 l0 12 z" fill="#7CA500"/>
+
+        <text x="470" y="222" font-size="9" fill="#8A8A8A" letter-spacing="1">RL -8.40</text>
+
+        <rect x="90" y="240" width="380" height="130" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+        <text x="100" y="234" font-size="9.5" fill="#5C5C5C" letter-spacing="1">PLATFORM LEVEL</text>
+        <line x1="120" y1="310" x2="440" y2="310" stroke="#7CA500" stroke-width="1.1"/>
+        <line x1="120" y1="340" x2="440" y2="340" stroke="#1A1A1A" stroke-width="1"/>
+        <rect x="175" y="280" width="7" height="65" fill="#fff" stroke="#1A1A1A" stroke-width="1"/>
+        <rect x="278" y="280" width="7" height="65" fill="#fff" stroke="#1A1A1A" stroke-width="1"/>
+        <rect x="381" y="280" width="7" height="65" fill="#fff" stroke="#1A1A1A" stroke-width="1"/>
+
+        <text x="440" y="392" font-size="9" fill="#8A8A8A" letter-spacing="1">RL -14.20</text>
+
+        <circle cx="180" cy="480" r="52" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+        <circle cx="380" cy="480" r="52" stroke="#1A1A1A" stroke-width="1.2" fill="none"/>
+        <circle cx="180" cy="480" r="38" stroke="#7CA500" stroke-width="0.8" fill="none" stroke-dasharray="3 3"/>
+        <circle cx="380" cy="480" r="38" stroke="#7CA500" stroke-width="0.8" fill="none" stroke-dasharray="3 3"/>
+        <text x="155" y="484" font-size="9" fill="#5C5C5C">TB-01</text>
+        <text x="355" y="484" font-size="9" fill="#5C5C5C">TB-02</text>
+
+        <line x1="180" y1="370" x2="180" y2="428" stroke="#CFCFCF" stroke-width="1"/>
+        <line x1="380" y1="370" x2="380" y2="428" stroke="#CFCFCF" stroke-width="1"/>
+
+        <line x1="60" y1="580" x2="500" y2="580" stroke="#1A1A1A" stroke-width="0.7"/>
+        <line x1="60" y1="574" x2="60" y2="586" stroke="#1A1A1A" stroke-width="0.7"/>
+        <line x1="500" y1="574" x2="500" y2="586" stroke="#1A1A1A" stroke-width="0.7"/>
+        <text x="255" y="572" font-size="9" fill="#5C5C5C">22.00 m</text>
+
+        <text x="60" y="618" font-size="10" fill="#1A1A1A" letter-spacing="1">SECTION A—A · TYPICAL ISLAND PLATFORM</text>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="positioning">
+  <div class="drawing-no">DWG 001<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Positioning</div>
+    <p class="positioning-statement">A design coordination specialist for underground metro stations — aligning architecture, engineering, and operations from early concept through BIM-coordinated, construction-ready delivery. <span class="dim2">Currently seeking cross-border work in Europe, alongside local licensed partners for compliance and submission.</span></p>
+    <div class="positioning-meta">
+      <div><div class="num">UA / EN / PL</div><div class="lbl">Working languages</div></div>
+      <div><div class="num">7 markets</div><div class="lbl">Currently seeking work</div></div>
+      <div><div class="num">Concept → Coordination</div><div class="lbl">Scope of engagement</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="drawing-no">DWG 002<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">What I Do</div>
+    <div class="section-head">
+      <h2>Services</h2>
+      <div class="tag">Concept-stage through coordinated, approval-ready design development.</div>
+    </div>
+    <div class="services-list">
+      <div class="service-row">
+        <div class="idx">01</div>
+        <h3>Multidisciplinary design coordination</h3>
+        <p>Architecture aligned with structure, MEP, systems, and operations across the full design team.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">02</div>
+        <h3>BIM coordination and digital delivery</h3>
+        <p>Model-based coordination and clash resolution, informed by direct software development experience — Revit API, C#.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">03</div>
+        <h3>Station concept design</h3>
+        <p>Spatial logic for underground stations — box geometry, level relationships, circulation, and passenger flow from first principles.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">04</div>
+        <h3>Layout and spatial planning</h3>
+        <p>Platform, concourse, and interchange arrangements resolved against structural, systems, and operational constraints.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">05</div>
+        <h3>Early-stage feasibility support</h3>
+        <p>Testing station concepts against site constraints, alignment options, and constructability before design commitments are made.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">06</div>
+        <h3>Approval-oriented design development</h3>
+        <p>Documentation structured for formal review and expertise processes, drawing on direct experience with government approval bodies.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">07</div>
+        <h3>Constructability and review optimization</h3>
+        <p>Design refinement for buildability, sequencing, and clarity under stakeholder and contractor scrutiny.</p>
+      </div>
+      <div class="service-row">
+        <div class="idx">08</div>
+        <h3>Local partner collaboration</h3>
+        <p>Structured handover to licensed local professionals for code compliance and formal submission in each jurisdiction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="background">
+  <div class="drawing-no">DWG 003<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Background</div>
+    <div class="section-head">
+      <h2>Coordination, under real delivery pressure.</h2>
+    </div>
+    <p class="background-text">Eight years working on underground metro stations, including the Vynohradar extension of the Kyiv Metro — four of those as <strong>Head of Architecture Department</strong>, where coordinating architecture, structure, systems, and operations across a live design team was the daily work, not a side task. Followed by five years as a <strong>BIM software developer</strong> — Revit API, C# — building the coordination tools other architects only use.</p>
+    <p class="background-text">That combination — leading multidisciplinary coordination on a live metro project, then building the software that supports it — is uncommon, and it's the reason to bring in a coordination specialist rather than leave that work to whoever has time for it on a generalist team.</p>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <h3>Coordination under real delivery pressure</h3>
+        <p>Four years directing how architecture, structure, MEP, and operations resolved against each other on a live underground station project.</p>
+      </div>
+      <div class="why-card">
+        <h3>A developer's view of BIM</h3>
+        <p>Five years building BIM software — Revit API, C# — bringing a working understanding of model structure, not just model use.</p>
+      </div>
+      <div class="why-card">
+        <h3>Underground station domain depth</h3>
+        <p>Eight years concentrated specifically on the constraints of underground stations, where coordination failures are expensive and hard to reverse.</p>
+      </div>
+      <div class="why-card">
+        <h3>Approval-process fluency</h3>
+        <p>Direct experience navigating formal government expertise and approval bodies — understanding what a coordinated package needs to contain.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="expertise">
+  <div class="drawing-no">DWG 004<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Timeline</div>
+    <div class="section-head">
+      <h2>Where the experience comes from.</h2>
+    </div>
+    <div class="expertise-wrap">
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="yrs">Before university</div>
+          <div class="desc">Grew up around architecture — my father practiced it, and I was around the work before I studied it formally.</div>
+        </div>
+        <div class="tl-item">
+          <div class="yrs">15 years</div>
+          <div class="desc"><strong>Architecture, overall</strong> — general practice, starting before formal study.</div>
+        </div>
+        <div class="tl-item nested">
+          <div class="yrs">8 of those years</div>
+          <div class="desc"><strong>Underground metro station design</strong>, including the Vynohradar extension of the Kyiv Metro.</div>
+        </div>
+        <div class="tl-item nested" style="margin-left:44px;">
+          <div class="yrs">4 of those years</div>
+          <div class="desc"><strong>Head of Architecture Department</strong>, leading the station design team.</div>
+        </div>
+        <div class="tl-item">
+          <div class="yrs">Following that, 5 years</div>
+          <div class="desc"><strong>BIM software development</strong> — Revit API, C# — in the AEC sector.</div>
+        </div>
+      </div>
+      <div>
+        <p class="founder-note">My work has been concentrated in one hard problem: the architecture of underground metro stations, where spatial planning, structure, systems, and passenger operations all have to resolve in a fixed, unforgiving volume.</p>
+        <p class="founder-note">I'm now bringing that experience to cross-border projects in Europe — not as a local code authority, but as an early-phase specialist who shapes the architecture and works alongside licensed local professionals for compliance and submission.</p>
+        <div class="signature">— Yaroslav Levandovskyi</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="drawing-no">DWG 005<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Process</div>
+    <div class="section-head">
+      <h2>How an engagement runs.</h2>
+    </div>
+    <div class="process-list">
+      <div class="process-step">
+        <div class="pnum">01</div>
+        <div>
+          <h3>Understand goals and constraints</h3>
+          <p>Alignment, site, operational requirements, and stakeholder expectations, established before any concept work begins.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="pnum">02</div>
+        <div>
+          <h3>Develop concept alternatives</h3>
+          <p>Multiple spatial strategies tested against passenger flow, structure, and constructability, not a single fixed proposal.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="pnum">03</div>
+        <div>
+          <h3>Align architecture, engineering, and operations</h3>
+          <p>The chosen concept is stress-tested with structural, systems, and operational stakeholders before it is locked in.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="pnum">04</div>
+        <div>
+          <h3>Coordinate BIM and design interfaces</h3>
+          <p>Model-based coordination across disciplines, resolving interfaces before they become site problems.</p>
+        </div>
+      </div>
+      <div class="process-step">
+        <div class="pnum">05</div>
+        <div>
+          <h3>Support approval and refinement with local partners</h3>
+          <p>Documentation and design intent handed to licensed local professionals for code compliance, submission, and formal approval.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="markets">
+  <div class="drawing-no">DWG 006<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Markets</div>
+    <div class="section-head">
+      <h2>Currently seeking work in.</h2>
+    </div>
+    <div class="markets-flex">
+      <div class="market-tag">Poland</div>
+      <div class="market-tag">Ireland</div>
+      <div class="market-tag">Sweden</div>
+      <div class="market-tag">Netherlands</div>
+      <div class="market-tag">Norway</div>
+      <div class="market-tag">Denmark</div>
+      <div class="market-tag">England</div>
+    </div>
+    <p class="markets-note">These markets combine active or planned metro investment with English as a viable working language for early-stage design consultancy.</p>
+    <p class="markets-note">I'm building relationships here now, working alongside local licensed partners who handle jurisdiction-specific compliance.</p>
+  </div>
+</section>
+
+<section id="collab">
+  <div class="drawing-no">DWG 007<br>REV A</div>
+  <div class="wrap">
+    <div class="level-marker">Collaboration Model</div>
+    <div class="section-head">
+      <h2>How I work with your team.</h2>
+    </div>
+    <div class="collab-grid">
+      <div class="collab-col">
+        <h3>What I bring</h3>
+        <p>Multidisciplinary design coordination and BIM delivery for underground metro stations — aligning architecture, structure, MEP, and operations into a single coordinated package ready for tender, approval submission, or handover.</p>
+      </div>
+      <div class="collab-col">
+        <h3>What stays with local partners</h3>
+        <p>Code compliance, technical certification, and formal regulatory submission — work that requires in-country licensing I don't hold and don't claim to.</p>
+      </div>
+      <div class="collab-col">
+        <h3>How I typically join</h3>
+        <p>As a specialist joining an existing design team or contractor's project, rather than leading a project independently — brought in for the station's concept and coordination phase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact-section">
+  <div class="drawing-no">DWG 008<br>REV A</div>
+  <div class="wrap contact-grid">
+    <div>
+      <h2 class="contact-headline">Let's discuss your underground station project.</h2>
+      <p class="contact-sub">Whether you're assembling a tender-stage team, shaping an early concept, or need coordination support on a live design package — a first conversation costs nothing to arrange.</p>
+      <div class="contact-cta">
+        <a href="mailto:yaroslav@leyarx.xyz" class="btn btn-primary">Book a Project Conversation</a>
+        <a href="#services" class="btn btn-secondary">Start a Collaboration</a>
+      </div>
+    </div>
+    <div class="contact-block">
+      <div class="row">
+        <div class="k">Email</div>
+        <div class="v"><a href="mailto:yaroslav@leyarx.xyz">yaroslav@leyarx.xyz</a></div>
+      </div>
+      <div class="row">
+        <div class="k">LinkedIn</div>
+        <div class="v"><a href="https://www.linkedin.com/in/leyarx/" rel="me">linkedin.com/in/leyarx</a></div>
+      </div>
+      <div class="row">
+        <div class="k">GitHub</div>
+        <div class="v"><a href="https://github.com/leyarx" rel="me">github.com/leyarx</a></div>
+      </div>
+      <div class="row">
+        <div class="k">Based in</div>
+        <div class="v">Europe · working across time zones</div>
+      </div>
+      <div class="row">
+        <div class="k">Languages</div>
+        <div class="v">Ukrainian, English, Polish</div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="titleblock">
+    <div class="tb-cell">
+      <div class="k">Name</div>
+      <div class="v">YAROSLAV LEVANDOVSKYI</div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Role</div>
+      <div class="v">UNDERGROUND METRO STATION ARCHITECT</div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Contact</div>
+      <div class="v"><a href="mailto:yaroslav@leyarx.xyz">yaroslav@leyarx.xyz</a></div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">GitHub</div>
+      <div class="v"><a href="https://github.com/leyarx">/leyarx</a></div>
+    </div>
+    <div class="tb-cell">
+      <div class="k">Rev / Date</div>
+      <div class="v">A — 2026</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
